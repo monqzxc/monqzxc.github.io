@@ -227,6 +227,7 @@ export default function ProjectsCarousel() {
 
   const { project, personal } = showcase[active];
   const url = projectPreviewUrl(project);
+  const featured = "featured" in project && project.featured;
   const position = `${String(active + 1).padStart(2, "0")} / ${String(COUNT).padStart(2, "0")}`;
 
   return (
@@ -261,6 +262,7 @@ export default function ProjectsCarousel() {
             onClick={event => onCardClick(index, event)}
           >
             <img src={projectCoverUrl(item)} alt="" width={600} height={800} draggable={false} loading={index < 4 || index > COUNT - 3 ? "eager" : "lazy"} decoding="async" />
+            {"featured" in item && item.featured && <span className={styles.featuredBadge} aria-hidden="true">Featured</span>}
           </button>
         ))}
       </div>
@@ -275,8 +277,9 @@ export default function ProjectsCarousel() {
       </div>
 
       <div className={styles.details} aria-live={autoplay ? "off" : "polite"}>
-        <div key={project.id} className={styles.detailsInner}>
+        <div key={project.id} className={`${styles.detailsInner} ${featured ? styles.featuredDetails : ""}`}>
           <div className={styles.identity}>
+            {featured && <p className={styles.featuredLabel}>Featured project</p>}
             <h3>{project.title}</h3>
             <p className={styles.meta}>{project.category}{personal ? " · after hours" : ""}</p>
           </div>

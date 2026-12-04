@@ -46,6 +46,21 @@
   pointer-events: none;
 }
 
+.featuredBadge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 5px 8px;
+  border: 1px solid color-mix(in srgb, var(--primary) 75%, transparent);
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--background) 86%, transparent);
+  color: var(--foreground);
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
 .card[data-near="false"] { filter: saturate(.82) brightness(.86); }
 .card[data-near="false"]:hover { filter: none; }
 
@@ -113,6 +128,19 @@
   border: 1px solid var(--border);
   border-radius: 16px;
   background: color-mix(in srgb, var(--card) 90%, transparent);
+}
+
+.featuredDetails {
+  border-color: color-mix(in srgb, var(--primary) 48%, var(--border));
+}
+
+.featuredLabel {
+  margin: 0 0 9px;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: .08em;
+  text-transform: uppercase;
 }
 
 /* Only the text swaps; the panel stays put so the change reads as content, not layout. */

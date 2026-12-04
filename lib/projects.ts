@@ -2,12 +2,13 @@ export const projects = [
   {
     id: "tesda-track",
     number: "01",
-    category: "AI-driven recommendations",
+    category: "AI training and assessment matching",
     title: "TESDA-TRACK",
-    summary: "Matches a learner's goal, in English, Filipino or Taglish, to TESDA qualifications and nearby centers, with an explained score.",
+    summary: "Matches goals written in English, Tagalog, or Taglish to TESDA training and assessment options, then compares centers by relevance and learner preferences.",
     tags: ["FastAPI + PostgreSQL", "pgvector embeddings", "React 19"],
     steps: 4,
     tone: "recruitment",
+    featured: true,
   },
   {
     id: "application-exam-management",
