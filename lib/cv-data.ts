@@ -35,7 +35,7 @@ const cvProjectDetails: Record<Project["id"], string> = {
 };
 export const monCv: CvData = {
   name: "Anthony Cabigayan", role: "Software Engineer", email: "suppmon27@gmail.com", phone: "", location: "Manila, Philippines", website: "github.com/monqzxc",
-  summary: "Full-stack developer focused on dependable enterprise systems and clear digital workflows. Builds Laravel, Vue, and Python applications for public-sector performance management, recruitment, personnel records, document automation, and AI-driven training recommendations.",
+  summary: "Full-stack developer building software since 2017, first with .NET Framework and MSSQL, then Laravel, Vue, and Python since 2022. Builds dependable public-sector systems for performance management, recruitment, personnel records, document automation, and AI-driven training recommendations.",
   skills: "PHP / Laravel\nPython / FastAPI\n.NET / MSSQL\nVue.js / Inertia.js\nJavaScript / React / Next.js\nMySQL / PostgreSQL\nDocker / Git\nPDF generation / Workflow design\nAI-assisted app building\nAI for brainstorming and planning\nData analysis fundamentals",
   eligibility: "Career Service Professional\nMarch 13, 2022 · Muntinlupa\nRating: 82.5%",
   interests: "Traveling, running, watching anime, gaming, and reading.",

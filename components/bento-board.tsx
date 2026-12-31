@@ -12,8 +12,9 @@ import styles from "./bento-board.module.css";
 
 const projectCount = projects.length + personalProjects.length;
 
-// Developer work began with freelance projects in April 2022 (see lib/cv-data.ts).
-const DEV_SINCE = new Date(2022, 3, 1);
+// Building software since the 2017 ITSSB skills competitions (.NET), then Laravel, Vue and Python from 2022.
+// The exact 2017 month is not recorded, so December keeps the count conservative.
+const DEV_SINCE = new Date(2017, 11, 1);
 
 function yearsSince(start: Date, now = new Date()) {
   const months = (now.getFullYear() - start.getFullYear()) * 12 + now.getMonth() - start.getMonth();
@@ -144,7 +145,7 @@ export default function BentoBoard() {
               <a className={`${styles.card} ${styles.tile} ${styles.stat} ${styles.statBottom}`} href={`${PORTFOLIO_HREF}#timeline`}>
                 {/* Counted at render; a build from before an anniversary may differ by a year. */}
                 <strong suppressHydrationWarning>{yearsSince(DEV_SINCE)}+</strong>
-                <span>Years as a developer</span>
+                <span>Years building software</span>
               </a>
             </div>
 
