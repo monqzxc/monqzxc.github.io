@@ -1,4 +1,4 @@
-import { personalProjects, projects } from "./projects.ts";
+import { personalProjects, projects, type Project } from "./projects.ts";
 
 export type CvEntry = { title: string; organization: string; period: string; details: string; url?: string };
 export type CvData = {
@@ -22,20 +22,31 @@ export const blankCv = (): CvData => ({
   name: "", role: "", email: "", phone: "", location: "", website: "", summary: "", skills: "", eligibility: "", interests: "",
   experience: [blankEntry()], projects: [], education: [blankEntry()], certifications: [], training: [], awards: [],
 });
+// The CV uses fuller descriptions than the short carousel summaries in lib/projects.ts.
+const cvProjectDetails: Record<Project["id"], string> = {
+  "tesda-track": "AI-driven training and assessment center recommendations. Match a learner's goal, in English, Filipino or Taglish, to TESDA qualifications, then rank nearby training and assessment centers with an explained score.",
+  "application-exam-management": "From a competency-based question bank to randomized applicant exams and automatically scored results.",
+  "hris-process": "Connect offices, plantilla positions, employee records, and daily time records in one personnel workflow.",
+  "job-application": "Follow an applicant from finding an opening and submitting requirements through assessment and appointment.",
+  "pcr-management": "Set office commitments, track monthly accomplishments, rate performance, and approve the final report.",
+  "pds-generation": "Turn personal information, education, work history, and training records into a print-ready Personal Data Sheet.",
+  "arta-client-survey": "Collect client feedback through office QR links, monitor responses, and generate regional or nationwide satisfaction reports.",
+  "zepimon": "A Pokémon walking game for Amazfit watches. Eggs hatch at 5 km and evolve as you go, with a phone app for the Dex, missions and expeditions.",
+};
 export const monCv: CvData = {
   name: "Anthony Cabigayan", role: "Software Engineer", email: "suppmon27@gmail.com", phone: "", location: "Manila, Philippines", website: "github.com/monqzxc",
   summary: "Full-stack developer focused on dependable enterprise systems and clear digital workflows. Builds Laravel, Vue, and Python applications for public-sector performance management, recruitment, personnel records, document automation, and AI-driven training recommendations.",
-  skills: "PHP / Laravel\nPython / FastAPI\nVue.js / Inertia.js\nJavaScript / React / Next.js\nMySQL / PostgreSQL\nDocker / Git\nPDF generation / Workflow design\nAI-assisted app building\nAI for brainstorming and planning\nData analysis fundamentals",
+  skills: "PHP / Laravel\nPython / FastAPI\n.NET\nVue.js / Inertia.js\nJavaScript / React / Next.js\nMySQL / PostgreSQL\nDocker / Git\nPDF generation / Workflow design\nAI-assisted app building\nAI for brainstorming and planning\nData analysis fundamentals",
   eligibility: "Career Service Professional\nMarch 13, 2022 · Muntinlupa\nRating: 82.5%",
   interests: "Traveling, running, watching anime, gaming, and reading.",
   experience: [
     { title: "Full-Stack Developer", organization: "TESDA", period: "November 2022 - Present", details: "Stack: Laravel 12, Vue 3 + Inertia, Python / FastAPI, React, MySQL, PostgreSQL + pgvector, Docker.\nBuilt TESDA-TRACK, an AI-driven training and assessment center recommender using a fine-tuned multilingual embedding model.\nBuilt PCR Management, HRIS, Application Exam Management, Job Application, and ARTA Client Survey systems.\nAutomated Personal Data Sheet generation with QR verification." },
     { title: "Freelance work", organization: "Independent", period: "April 2022 - October 2022", details: "" },
-    { title: "IT Support Staff", organization: "TESDA Region IV-A", period: "January 2020 - March 2022", details: "" },
+    { title: "IT Support Staff", organization: "TESDA Region IV-A", period: "January 2020 - March 2022", details: "Worked with .NET alongside IT support duties." },
   ],
   projects: [
-    ...projects.map(project => ({ title: project.title, organization: project.tags.join(" · "), period: "", details: project.summary })),
-    ...personalProjects.map(project => ({ title: `${project.title} (personal project)`, organization: project.tags.join(" · "), period: "", details: project.summary })),
+    ...projects.map(project => ({ title: project.title, organization: project.tags.join(" · "), period: "", details: cvProjectDetails[project.id] })),
+    ...personalProjects.map(project => ({ title: `${project.title} (personal project)`, organization: project.tags.join(" · "), period: "", details: cvProjectDetails[project.id] })),
   ],
   education: [
     { title: "BS in Computer Science", organization: "St. Nicolas College of Business and Technology", period: "June 2016 - March 2019", details: "" },
@@ -54,7 +65,7 @@ export const monCv: CvData = {
     { title: "Technical Essentials on AWS", organization: "Trainocate", period: "January 20, 2025 · 8 hours", details: "" },
   ],
   awards: [
-    { title: "WorldSkills Kazan", organization: "Team Philippines · IT Software Solutions for Business", period: "2019", details: "", url: "https://www.credly.com/badges/07a81712-0ffb-459b-934c-f68c680caa93/public_url" },
+    { title: "WorldSkills Kazan", organization: "Team Philippines · IT Software Solutions for Business", period: "2019", details: "Competed using .NET Framework.", url: "https://www.credly.com/badges/07a81712-0ffb-459b-934c-f68c680caa93/public_url" },
     { title: "Medallion for Excellence · ITSSB", organization: "WorldSkills ASEAN Bangkok", period: "2018", details: "" },
     { title: "Silver Medal · ITSSB", organization: "Zonal Skills Competition", period: "2017", details: "" },
     { title: "Gold Medals · ITSSB", organization: "Regional and Provincial Skills Competitions", period: "2017", details: "" },
