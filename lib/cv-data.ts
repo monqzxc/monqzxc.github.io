@@ -36,7 +36,7 @@ const cvProjectDetails: Record<Project["id"], string> = {
 export const monCv: CvData = {
   name: "Anthony Cabigayan", role: "Software Engineer", email: "suppmon27@gmail.com", phone: "", location: "Manila, Philippines", website: "github.com/monqzxc",
   summary: "Full-stack developer focused on dependable enterprise systems and clear digital workflows. Builds Laravel, Vue, and Python applications for public-sector performance management, recruitment, personnel records, document automation, and AI-driven training recommendations.",
-  skills: "PHP / Laravel\nPython / FastAPI\n.NET\nVue.js / Inertia.js\nJavaScript / React / Next.js\nMySQL / PostgreSQL\nDocker / Git\nPDF generation / Workflow design\nAI-assisted app building\nAI for brainstorming and planning\nData analysis fundamentals",
+  skills: "PHP / Laravel\nPython / FastAPI\n.NET / MSSQL\nVue.js / Inertia.js\nJavaScript / React / Next.js\nMySQL / PostgreSQL\nDocker / Git\nPDF generation / Workflow design\nAI-assisted app building\nAI for brainstorming and planning\nData analysis fundamentals",
   eligibility: "Career Service Professional\nMarch 13, 2022 · Muntinlupa\nRating: 82.5%",
   interests: "Traveling, running, watching anime, gaming, and reading.",
   experience: [
@@ -65,9 +65,9 @@ export const monCv: CvData = {
     { title: "Technical Essentials on AWS", organization: "Trainocate", period: "January 20, 2025 · 8 hours", details: "" },
   ],
   awards: [
-    { title: "WorldSkills Kazan", organization: "Team Philippines · IT Software Solutions for Business", period: "2019", details: "Competed using .NET Framework.", url: "https://www.credly.com/badges/07a81712-0ffb-459b-934c-f68c680caa93/public_url" },
-    { title: "Medallion for Excellence · ITSSB", organization: "WorldSkills ASEAN Bangkok", period: "2018", details: "" },
-    { title: "Silver Medal · ITSSB", organization: "Zonal Skills Competition", period: "2017", details: "" },
-    { title: "Gold Medals · ITSSB", organization: "Regional and Provincial Skills Competitions", period: "2017", details: "" },
+    { title: "WorldSkills Kazan", organization: "Team Philippines · IT Software Solutions for Business", period: "2019", details: ".NET Framework, MSSQL", url: "https://www.credly.com/badges/07a81712-0ffb-459b-934c-f68c680caa93/public_url" },
+    { title: "Medallion for Excellence · ITSSB", organization: "WorldSkills ASEAN Bangkok", period: "2018", details: ".NET Framework, MSSQL" },
+    { title: "Silver Medal · ITSSB", organization: "Zonal Skills Competition", period: "2017", details: ".NET Framework, MSSQL" },
+    { title: "Gold Medals · ITSSB", organization: "Regional and Provincial Skills Competitions", period: "2017", details: ".NET Framework, MSSQL" },
   ],
 };

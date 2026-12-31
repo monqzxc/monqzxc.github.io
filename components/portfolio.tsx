@@ -17,8 +17,8 @@ import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import styles from "./portfolio.module.css";
 
 const milestones: Milestone[] = [
-  { year: "2018", title: "ASEAN Skills Competition, Bangkok", text: "Medallion for Excellence." },
-  { year: "2019", title: "WorldSkills Kazan", text: "Represented the Philippines in IT Software Solutions, competing with .NET Framework.", link: monCv.awards.find(award => award.title === "WorldSkills Kazan")?.url },
+  { year: "2018", title: "ASEAN Skills Competition, Bangkok", text: "Medallion for Excellence in IT Software Solutions, competing with .NET Framework and MSSQL." },
+  { year: "2019", title: "WorldSkills Kazan", text: "Represented the Philippines in IT Software Solutions, competing with .NET Framework and MSSQL.", link: monCv.awards.find(award => award.title === "WorldSkills Kazan")?.url },
   { year: "2020", title: "Joined TESDA", text: "Building HR and operations systems for the public sector." },
   { year: "2022", title: "Laravel, Vue and Inertia", text: "Moved our apps to a reactive stack." },
   { year: "2024–now", title: "Full-stack, Laravel to AI", text: "Performance, recruitment and HR platforms, plus an AI recommender." },
